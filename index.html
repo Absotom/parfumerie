@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#bfd58c" />
+    <meta name="description" content="Une petite parfumerie à Grasse." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <title>La Parfumerie</title>
+    <script type="module" crossorigin src="./assets/index-BpMrMMjl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CS7fPXpi.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="labels"></div>
+    <div id="hud" hidden>
+      <div id="top">
+        <p id="coins" class="pill"></p>
+        <p id="basket" class="pill"></p>
+        <button id="open-shop" class="pill" type="button" aria-label="Boutique" hidden></button>
+        <button id="open-menu" class="pill" type="button" aria-label="Menu"></button>
+      </div>
+      <ul id="shelf" class="pill"></ul>
+      <p id="toast" role="status" hidden></p>
+      <p id="hint" hidden></p>
+    </div>
+    <div id="finger" aria-hidden="true" hidden><i></i></div>
+    <div id="stick" hidden><div id="knob"></div></div>
+
+    <button id="open-map" type="button" hidden></button>
+    <div id="recipes" hidden></div>
+    <div id="fade" aria-hidden="true"></div>
+
+    <form id="creator" class="sheet" autocomplete="off" hidden>
+      <h1></h1>
+      <label>Ton prénom <input id="name" type="text" maxlength="14" enterkeyhint="done" /></label>
+      <div id="choices"></div>
+      <button class="go" type="submit"></button>
+    </form>
+
+    <dialog id="shop" aria-labelledby="shop-title">
+      <header><h2 id="shop-title">Boutique</h2><p id="shop-coins" class="pill"></p></header>
+      <div id="shop-tabs" role="tablist">
+        <button type="button" role="tab" data-list="upgrades" aria-selected="true">Outils</button>
+        <button type="button" role="tab" data-list="workshop" aria-selected="false">Atelier</button>
+        <button type="button" role="tab" data-list="crew" aria-selected="false">Équipe</button>
+        <button type="button" role="tab" data-list="decors" aria-selected="false">Décor</button>
+      </div>
+      <div id="shop-list">
+        <ul id="upgrades"></ul>
+        <ul id="workshop" hidden></ul>
+        <ul id="crew" hidden></ul>
+        <ul id="decors" hidden></ul>
+      </div>
+      <form method="dialog"><button class="go">Retour au jardin</button></form>
+    </dialog>
+
+    <dialog id="map" aria-labelledby="map-title">
+      <header><h2 id="map-title">Autour de Grasse</h2><p id="map-coins" class="pill"></p></header>
+      <div id="land"></div>
+      <div id="place"><div></div><button class="go" type="button"></button></div>
+      <form method="dialog"><button class="plain">Fermer</button></form>
+    </dialog>
+
+    <dialog id="menu">
+      <h2>La Parfumerie</h2>
+      <button id="install" type="button" hidden>Installer le jeu</button>
+      <details>
+        <summary>Comment jouer</summary>
+        <ol>
+          <li>Marche sur la terre pour planter, puis sur les fleurs ouvertes pour les cueillir.</li>
+          <li>Porte lavande et roses à l’alambic, le jasmin à l’enfleurage, les fleurs du jardin du bas à la macération. 3 fleurs donnent 1 essence.</li>
+          <li>Reviens prendre les essences quand elles sont prêtes.</li>
+          <li>À la table du parfumeur, touche une recette.</li>
+          <li>Apporte le flacon au client qui le demande.</li>
+          <li>Avec tes pièces, va sur une parcelle fermée pour l’ouvrir, puis dépense le reste à la boutique.</li>
+          <li>Après les violettes, la carte permet d’acheter un magasin et des domaines, et la boutique d’embaucher une équipe.</li>
+        </ol>
+      </details>
+      <button id="edit" type="button">Changer de personnage</button>
+      <button id="sound" type="button"></button>
+      <button id="reset" type="button"></button>
+      <form method="dialog"><button class="go">Reprendre</button></form>
+      <small>Partie sauvegardée sur ce téléphone. Décor : objets KayKit, de Kay Lousberg (CC0).</small>
+    </dialog>
+  </body>
+</html>
