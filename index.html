@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-BpMrMMjl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CS7fPXpi.css">
+    <script type="module" crossorigin src="./assets/index-CArQma59.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CtQyjCZ9.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -38,7 +38,16 @@
       <label>Ton prénom <input id="name" type="text" maxlength="14" enterkeyhint="done" /></label>
       <div id="choices"></div>
       <button class="go" type="submit"></button>
+      <button class="plain restore" type="button">J’ai déjà une partie</button>
     </form>
+
+    <input id="backup-file" type="file" hidden />
+    <dialog id="restore" aria-labelledby="restore-title">
+      <h2 id="restore-title">Reprendre une partie</h2>
+      <p></p>
+      <button class="go" type="button"></button>
+      <form method="dialog"><button class="plain">Annuler</button></form>
+    </dialog>
 
     <dialog id="shop" aria-labelledby="shop-title">
       <header><h2 id="shop-title">Boutique</h2><p id="shop-coins" class="pill"></p></header>
@@ -81,9 +90,11 @@
       </details>
       <button id="edit" type="button">Changer de personnage</button>
       <button id="sound" type="button"></button>
+      <button id="backup" type="button">Sauvegarder ma partie</button>
+      <button class="restore" type="button">Reprendre une partie</button>
       <button id="reset" type="button"></button>
-      <form method="dialog"><button class="go">Reprendre</button></form>
-      <small>Partie sauvegardée sur ce téléphone. Décor : objets KayKit, de Kay Lousberg (CC0).</small>
+      <form method="dialog"><button class="go">Retour au jeu</button></form>
+      <small><span id="kept"></span> Décor : objets KayKit, de Kay Lousberg (CC0).</small>
     </dialog>
   </body>
 </html>
