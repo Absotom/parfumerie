@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-BsFIGY66.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C2IxhKsB.css">
+    <script type="module" crossorigin src="./assets/index-CnmrZNoD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C_oI14sc.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -31,6 +31,20 @@
 
     <button id="open-map" type="button" hidden></button>
     <div id="recipes" hidden></div>
+    <section id="plant" aria-label="Usine" hidden>
+      <div id="line">
+        <p id="line-title"></p>
+        <div id="line-choices"></div>
+      </div>
+      <div id="desk">
+        <h2>Commandes acceptées</h2>
+        <p id="no-orders">Aucune pour l’instant. Accepte jusqu’à 3 commandes.</p>
+        <ul id="orders"></ul>
+        <h2>Propositions</h2>
+        <ul id="offers"></ul>
+        <label id="supply-row"><input id="supply" type="checkbox" /> Envoyer le surplus de l’entrepôt au magasin</label>
+      </div>
+    </section>
     <div id="fade" aria-hidden="true"></div>
 
     <form id="creator" class="sheet" autocomplete="off" hidden>
@@ -54,16 +68,18 @@
       <div id="shop-tabs" role="tablist">
         <button type="button" role="tab" data-list="upgrades" aria-selected="true">Outils</button>
         <button type="button" role="tab" data-list="workshop" aria-selected="false">Atelier</button>
+        <button type="button" role="tab" data-list="plant-upgrades" aria-selected="false" hidden>Usine</button>
         <button type="button" role="tab" data-list="crew" aria-selected="false">Équipe</button>
         <button type="button" role="tab" data-list="decors" aria-selected="false">Décor</button>
       </div>
       <div id="shop-list">
         <ul id="upgrades"></ul>
         <ul id="workshop" hidden></ul>
+        <ul id="plant-upgrades" hidden></ul>
         <ul id="crew" hidden></ul>
         <ul id="decors" hidden></ul>
       </div>
-      <form method="dialog"><button class="go">Retour au jardin</button></form>
+      <form method="dialog"><button class="go">Fermer</button></form>
     </dialog>
 
     <dialog id="lab" aria-labelledby="lab-title">
@@ -117,6 +133,7 @@
           <li>Après les violettes, la carte permet d’acheter un magasin et des domaines, et la boutique d’embaucher une équipe.</li>
           <li>Une fois le magasin ouvert, choisis « Pour le magasin » à la table : ces flacons sont mis de côté pour ses étagères.</li>
           <li>Après le Bouquet de Grasse, touche « Mes créations » à la table pour inventer tes parfums. Le carnet donne des indices sur les accords.</li>
+          <li>La carte propose alors une usine : accepte des commandes de gros au bureau, règle les chaînes, puis va au quai charger le camion.</li>
         </ol>
       </details>
       <button id="edit" type="button">Changer de personnage</button>
