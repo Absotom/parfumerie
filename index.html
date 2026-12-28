@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-B2hCAjUE.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D-8X81X6.css">
+    <script type="module" crossorigin src="./assets/index-D5r-YxZN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C2IxhKsB.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -66,6 +66,35 @@
       <form method="dialog"><button class="go">Retour au jardin</button></form>
     </dialog>
 
+    <dialog id="lab" aria-labelledby="lab-title">
+      <header><h2 id="lab-title">Atelier de création</h2></header>
+      <div id="lab-tabs" class="switch" role="tablist">
+        <button type="button" role="tab" data-page="compose" aria-selected="true">Composer</button>
+        <button type="button" role="tab" data-page="notebook" aria-selected="false">Carnet</button>
+        <button type="button" role="tab" data-page="creations" aria-selected="false">Mes parfums</button>
+      </div>
+      <div id="lab-page">
+        <div id="compose">
+          <section id="mix">
+            <p>Dose 3 à 5 gouttes. Certains mélanges cachent des accords.</p>
+            <div id="drops"></div>
+            <div id="flowers"></div>
+            <button class="go" type="button"></button>
+          </section>
+          <form id="result" autocomplete="off" hidden>
+            <div id="verdict" role="status"></div>
+            <label>Son nom <input id="perfume-name" type="text" maxlength="20" enterkeyhint="done" /></label>
+            <div id="flask"></div>
+            <button class="go" type="submit"></button>
+            <button class="plain" type="button">Essayer un autre mélange</button>
+          </form>
+        </div>
+        <ul id="notebook" hidden></ul>
+        <ul id="creations" hidden></ul>
+      </div>
+      <form method="dialog"><button class="plain">Retour au jardin</button></form>
+    </dialog>
+
     <dialog id="map" aria-labelledby="map-title">
       <header><h2 id="map-title">Autour de Grasse</h2><p id="map-coins" class="pill"></p></header>
       <div id="land"></div>
@@ -87,6 +116,7 @@
           <li>Avec tes pièces, va sur une parcelle fermée pour l’ouvrir, puis dépense le reste à la boutique.</li>
           <li>Après les violettes, la carte permet d’acheter un magasin et des domaines, et la boutique d’embaucher une équipe.</li>
           <li>Une fois le magasin ouvert, choisis « Pour le magasin » à la table : ces flacons sont mis de côté pour ses étagères.</li>
+          <li>Après le Bouquet de Grasse, touche « Mes créations » à la table pour inventer tes parfums. Le carnet donne des indices sur les accords.</li>
         </ol>
       </details>
       <button id="edit" type="button">Changer de personnage</button>
