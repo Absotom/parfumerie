@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-_fpMvVuc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BZmUJQJp.css">
+    <script type="module" crossorigin src="./assets/index-BoWlk4Yy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CiGLAX5I.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -105,6 +105,18 @@
       <form method="dialog"><button class="go">Fermer</button></form>
     </dialog>
 
+    <dialog id="person" aria-labelledby="person-name">
+      <div id="person-who"></div>
+      <p id="person-now"></p>
+      <ul id="person-skills"></ul>
+      <p id="person-next"></p>
+      <p id="person-wage"></p>
+      <div id="person-buttons">
+        <button id="person-manage" type="button">Changer de poste</button>
+        <form method="dialog"><button class="go">Fermer</button></form>
+      </div>
+    </dialog>
+
     <dialog id="lab" aria-labelledby="lab-title">
       <header><h2 id="lab-title">Atelier de création</h2></header>
       <div id="lab-tabs" class="switch" role="tablist">
@@ -173,7 +185,7 @@
           <li>Après le Bouquet de Grasse, touche « Mes créations » à la table pour inventer tes parfums. Le carnet donne des indices sur les accords.</li>
           <li>La carte propose alors une usine : accepte des commandes de gros au bureau, règle les chaînes, puis va au quai charger le camion.</li>
           <li>Les domaines livrent leurs fleurs à l’usine par camion. Des employés à la réception, aux alambics et aux chaînes la font tourner bien plus vite.</li>
-          <li>Le bouton Équipe sert à choisir des candidats, leur poste et leur formation. « Voir » montre où travaille quelqu’un. Touche tes pièces pour suivre les comptes.</li>
+          <li>Le bouton Équipe sert à choisir des candidats, leur poste et leur formation. « Voir » montre où travaille quelqu’un, et le toucher dans le décor ouvre sa fiche. Touche tes pièces pour suivre les comptes.</li>
         </ol>
       </details>
       <button id="edit" type="button">Changer de personnage</button>
