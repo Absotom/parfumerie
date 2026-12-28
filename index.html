@@ -9,15 +9,15 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-CnmrZNoD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C_oI14sc.css">
+    <script type="module" crossorigin src="./assets/index-Dqs39RVB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B7oqE5CP.css">
   </head>
   <body>
     <canvas id="game"></canvas>
     <div id="labels"></div>
     <div id="hud" hidden>
       <div id="top">
-        <p id="coins" class="pill"></p>
+        <button id="coins" class="pill" type="button" aria-label="Voir les comptes" disabled></button>
         <p id="basket" class="pill"></p>
         <button id="open-shop" class="pill" type="button" aria-label="Boutique" hidden></button>
         <button id="open-menu" class="pill" type="button" aria-label="Menu"></button>
@@ -76,7 +76,17 @@
         <ul id="upgrades"></ul>
         <ul id="workshop" hidden></ul>
         <ul id="plant-upgrades" hidden></ul>
-        <ul id="crew" hidden></ul>
+        <div id="crew" hidden>
+          <p id="team-closed">Tu pourras embaucher après les violettes.</p>
+          <div id="team-open">
+            <h3>Candidats</h3>
+            <p id="renew"></p>
+            <ul id="candidates"></ul>
+            <h3>Mon équipe</h3>
+            <p id="no-team">Personne pour l’instant. Chacun peut tenir n’importe quel poste, et progresse en travaillant.</p>
+            <ul id="people"></ul>
+          </div>
+        </div>
         <ul id="decors" hidden></ul>
       </div>
       <form method="dialog"><button class="go">Fermer</button></form>
@@ -114,8 +124,23 @@
     <dialog id="map" aria-labelledby="map-title">
       <header><h2 id="map-title">Autour de Grasse</h2><p id="map-coins" class="pill"></p></header>
       <div id="land"></div>
-      <div id="place"><div></div><button class="go" type="button"></button></div>
+      <div id="place"><div></div><label id="route-row" hidden><input id="route" type="checkbox" /> Partager ses fleurs entre l’atelier et l’usine</label><button class="go" type="button"></button></div>
       <form method="dialog"><button class="plain">Fermer</button></form>
+    </dialog>
+
+    <dialog id="books" aria-labelledby="books-title">
+      <h2 id="books-title">Les comptes</h2>
+      <div id="books-page">
+        <div id="books-new">
+          <p>Ton entreprise grandit : elle a maintenant des charges. Toutes les 10 minutes de jeu, un bilan compte les ventes et règle les salaires et les loyers, puis l’énergie et le carburant de l’usine.</p>
+          <p><strong>Le premier bilan est offert.</strong> Rien ne se paie quand le jeu est fermé. Pour revenir ici, touche tes pièces.</p>
+        </div>
+        <p id="books-due" hidden></p>
+        <div id="books-now"></div>
+        <p id="books-last"></p>
+        <div id="loans"></div>
+      </div>
+      <form method="dialog"><button class="go">Fermer</button></form>
     </dialog>
 
     <dialog id="menu">
@@ -134,6 +159,8 @@
           <li>Une fois le magasin ouvert, choisis « Pour le magasin » à la table : ces flacons sont mis de côté pour ses étagères.</li>
           <li>Après le Bouquet de Grasse, touche « Mes créations » à la table pour inventer tes parfums. Le carnet donne des indices sur les accords.</li>
           <li>La carte propose alors une usine : accepte des commandes de gros au bureau, règle les chaînes, puis va au quai charger le camion.</li>
+          <li>Les domaines livrent leurs fleurs à l’usine par camion. Des employés à la réception, aux alambics et aux chaînes la font tourner bien plus vite.</li>
+          <li>À la boutique, onglet Équipe, choisis des candidats, leur poste et leur formation. Touche tes pièces pour suivre les comptes.</li>
         </ol>
       </details>
       <button id="edit" type="button">Changer de personnage</button>
