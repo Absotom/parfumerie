@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-YSqX7jr8.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CiGLAX5I.css">
+    <script type="module" crossorigin src="./assets/index-BhzAo4Si.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-KKl-gze2.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -23,6 +23,7 @@
         <button id="open-menu" class="pill" type="button" aria-label="Menu"></button>
       </div>
       <ul id="shelf" class="pill"></ul>
+      <button id="unpaid" type="button" hidden></button>
       <p id="toast" role="status" hidden></p>
       <p id="hint" hidden></p>
     </div>
@@ -111,6 +112,7 @@
       <ul id="person-skills"></ul>
       <p id="person-next"></p>
       <p id="person-wage"></p>
+      <button id="person-pay" type="button" hidden></button>
       <div id="person-buttons">
         <button id="person-manage" type="button">Changer de poste</button>
         <form method="dialog"><button class="go">Fermer</button></form>
@@ -160,7 +162,7 @@
           <p>Ton entreprise grandit : elle a maintenant des charges. Toutes les 10 minutes de jeu, un bilan compte les ventes et règle les salaires et les loyers, puis l’énergie et le carburant de l’usine.</p>
           <p><strong>Le premier bilan est offert.</strong> Rien ne se paie quand le jeu est fermé. Pour revenir ici, touche tes pièces.</p>
         </div>
-        <p id="books-due" hidden></p>
+        <div id="books-due" hidden></div>
         <div id="books-now"></div>
         <p id="books-last"></p>
         <div id="loans"></div>
