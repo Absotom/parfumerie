@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-DIHajyfC.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-LdmMKxtO.css">
+    <script type="module" crossorigin src="./assets/index-CCNh254l.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DeDxkpey.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -68,6 +68,29 @@
         <div id="dealer-buttons">
           <button id="later" type="button">Plus tard</button>
           <button id="buy-lot" class="go" type="button"></button>
+        </div>
+      </div>
+    </section>
+    <section id="contest" aria-label="Concours" hidden>
+      <div id="jury">
+        <p id="jury-title"></p>
+        <ul id="judges"></ul>
+        <div id="jury-buttons">
+          <button id="rehearse" type="button"></button>
+          <button id="present" class="go" type="button"></button>
+        </div>
+      </div>
+      <div id="ribbons">
+        <p id="ribbons-title"></p>
+        <div id="prizes"></div>
+      </div>
+      <p id="rival"></p>
+      <div id="podium">
+        <p id="podium-title"></p>
+        <ol id="ranks"></ol>
+        <div id="podium-end" role="status">
+          <div></div>
+          <button id="podium-close" class="go" type="button">Continuer</button>
         </div>
       </div>
     </section>
@@ -159,7 +182,8 @@
             <p id="free-mix">Dose 3 à 5 gouttes. Certains mélanges cachent des accords.</p>
             <div id="request" hidden>
               <div role="status"></div>
-              <button type="button">Composer librement</button>
+              <button type="button" class="present" hidden></button>
+              <button type="button" class="free">Composer librement</button>
             </div>
             <div id="drops"></div>
             <div id="flowers"></div>
@@ -267,6 +291,7 @@
           <li>Quand un parfum se vend trop, les clients s’en lassent : une flèche rouge montre que son prix baisse. Vends d’autres parfums, et il remonte.</li>
           <li>Les fleurs attirent des animaux : quand une patte apparaît, reste un instant près d’elle. Touche l’étoile, puis « Animaux », pour voir ton carnet et choisir la fleur qui les attire.</li>
           <li>Le vieux musée se vend sur la carte. Donne à chaque salle sa collection, puis paie les travaux : chacune t’offre quelque chose. Un brocanteur apporte les flacons anciens au jardin, mais un seul est le vrai.</li>
+          <li>Avec trois accords au carnet, le concours s’ouvre sur la carte. Tu as trois essais devant le jury, et le meilleur compte. Les rubans s’échangent sur la place contre des tenues, des chapeaux et des décors.</li>
           <li>Au niveau 5 de renommée, la carte a une page Corse. Achète le terrain, cueille l’immortelle et le myrte, puis prends un bateau pour rapporter la récolte.</li>
           <li>La boutique du port vend les flacons en trop à Grasse. Touche le bateau sur la carte pour choisir ce qu’il emporte. En Corse, on ne se lasse pas des mêmes parfums.</li>
           <li>Le bouton Équipe sert à choisir des candidats, leur poste et leur formation. « Voir » montre où travaille quelqu’un, et le toucher dans le décor ouvre sa fiche. Touche tes pièces pour suivre les comptes.</li>
