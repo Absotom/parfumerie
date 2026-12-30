@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-GwnOYKiT.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DwpMn6jB.css">
+    <script type="module" crossorigin src="./assets/index-DIHajyfC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-LdmMKxtO.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -50,6 +50,25 @@
         <h2>Propositions</h2>
         <ul id="offers"></ul>
         <label id="supply-row"><input id="supply" type="checkbox" /> Envoyer le surplus de l’entrepôt au magasin</label>
+      </div>
+    </section>
+    <section id="visit" aria-label="Musée" hidden>
+      <div id="room">
+        <p id="room-title"></p>
+        <ul id="wants"></ul>
+        <div id="room-buttons">
+          <button id="give" type="button"></button>
+          <button id="restore" class="go" type="button"></button>
+        </div>
+      </div>
+      <div id="dealer">
+        <p id="dealer-title"></p>
+        <ul id="clues"></ul>
+        <div id="lots"></div>
+        <div id="dealer-buttons">
+          <button id="later" type="button">Plus tard</button>
+          <button id="buy-lot" class="go" type="button"></button>
+        </div>
       </div>
     </section>
     <div id="fade" aria-hidden="true"></div>
@@ -162,9 +181,24 @@
     </dialog>
 
     <dialog id="fame" aria-labelledby="fame-title">
-      <h2 id="fame-title">La renommée</h2>
-      <div id="fame-now"></div>
-      <ul id="fame-levels"></ul>
+      <h2 id="fame-title"></h2>
+      <div id="fame-tabs" class="switch" role="tablist">
+        <button type="button" role="tab" data-page="levels">Niveaux</button>
+        <button type="button" role="tab" data-page="animals">Animaux</button>
+        <button type="button" role="tab" data-page="museum">Musée</button>
+      </div>
+      <div id="page-levels" class="page">
+        <div id="fame-now" class="now"></div>
+        <ul id="fame-levels"></ul>
+      </div>
+      <div id="page-animals" class="page" hidden>
+        <div id="animals-now" class="now"></div>
+        <ul id="animals"></ul>
+      </div>
+      <div id="page-museum" class="page" hidden>
+        <div id="museum-now" class="now"></div>
+        <ul id="museum-rooms"></ul>
+      </div>
       <form method="dialog"><button class="go">Fermer</button></form>
     </dialog>
 
@@ -231,6 +265,8 @@
           <li>La carte propose alors une usine : accepte des commandes de gros au bureau, règle les chaînes, puis va au quai charger le camion. Quelqu’un à l’expédition s’occupe des commandes et du camion à ta place.</li>
           <li>Les domaines livrent leurs fleurs à l’usine par camion. Des employés à la réception, aux alambics et aux chaînes la font tourner bien plus vite.</li>
           <li>Quand un parfum se vend trop, les clients s’en lassent : une flèche rouge montre que son prix baisse. Vends d’autres parfums, et il remonte.</li>
+          <li>Les fleurs attirent des animaux : quand une patte apparaît, reste un instant près d’elle. Touche l’étoile, puis « Animaux », pour voir ton carnet et choisir la fleur qui les attire.</li>
+          <li>Le vieux musée se vend sur la carte. Donne à chaque salle sa collection, puis paie les travaux : chacune t’offre quelque chose. Un brocanteur apporte les flacons anciens au jardin, mais un seul est le vrai.</li>
           <li>Au niveau 5 de renommée, la carte a une page Corse. Achète le terrain, cueille l’immortelle et le myrte, puis prends un bateau pour rapporter la récolte.</li>
           <li>La boutique du port vend les flacons en trop à Grasse. Touche le bateau sur la carte pour choisir ce qu’il emporte. En Corse, on ne se lasse pas des mêmes parfums.</li>
           <li>Le bouton Équipe sert à choisir des candidats, leur poste et leur formation. « Voir » montre où travaille quelqu’un, et le toucher dans le décor ouvre sa fiche. Touche tes pièces pour suivre les comptes.</li>
