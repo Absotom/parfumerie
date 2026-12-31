@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-CCNh254l.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DeDxkpey.css">
+    <script type="module" crossorigin src="./assets/index-ZSPwPBI2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bw5Wpb7M.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -71,6 +71,14 @@
         </div>
       </div>
     </section>
+    <section id="plot" aria-label="Terrain" hidden>
+      <p id="plot-title"></p>
+      <div id="plot-flowers"></div>
+      <div id="plot-buttons">
+        <button id="plot-close" type="button"></button>
+        <button id="plot-go" class="go" type="button"></button>
+      </div>
+    </section>
     <section id="contest" aria-label="Concours" hidden>
       <div id="jury">
         <p id="jury-title"></p>
@@ -96,12 +104,28 @@
     </section>
     <div id="fade" aria-hidden="true"></div>
 
+    <section id="title" aria-labelledby="title-name" hidden>
+      <header>
+        <span id="title-logo" aria-hidden="true"></span>
+        <h1 id="title-name">La Parfumerie</h1>
+        <p>Ta maison de parfum, à Grasse</p>
+      </header>
+      <footer>
+        <p id="title-game" class="pill" hidden></p>
+        <button id="title-go" class="go" type="button"></button>
+        <button class="plain restore" type="button">J’ai déjà une partie</button>
+      </footer>
+    </section>
+
     <form id="creator" class="sheet" autocomplete="off" hidden>
       <h1></h1>
-      <label>Ton prénom <input id="name" type="text" maxlength="14" enterkeyhint="done" /></label>
-      <div id="choices"></div>
+      <div id="who">
+        <input id="name" type="text" maxlength="14" enterkeyhint="done" placeholder="Ton prénom" aria-label="Ton prénom" />
+        <button id="random" type="button"></button>
+      </div>
+      <div id="look-tabs" class="switch" role="tablist" aria-label="Ton personnage"></div>
+      <div id="choices" role="tabpanel"></div>
       <button class="go" type="submit"></button>
-      <button class="plain restore" type="button">J’ai déjà une partie</button>
     </form>
 
     <input id="backup-file" type="file" hidden />
