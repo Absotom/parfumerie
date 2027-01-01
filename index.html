@@ -9,8 +9,8 @@
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>La Parfumerie</title>
-    <script type="module" crossorigin src="./assets/index-CCC_SKzy.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D41h0xIx.css">
+    <script type="module" crossorigin src="./assets/index-v5abhxTL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C2AgwxLt.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -77,6 +77,35 @@
       <div id="plot-buttons">
         <button id="plot-close" type="button"></button>
         <button id="plot-go" class="go" type="button"></button>
+      </div>
+    </section>
+    <button id="open-decor" type="button" hidden></button>
+    <section id="decorate" aria-label="Décoration" hidden>
+      <div id="decor-head">
+        <p id="charm"></p>
+        <button id="decor-done" type="button">Terminé</button>
+      </div>
+      <div id="decor-catalog">
+        <div id="decor-places" role="tablist"></div>
+        <div id="decor-pages"></div>
+        <div id="decor-items"></div>
+        <div id="decor-paint" hidden>
+          <p id="paint-title"></p>
+          <button id="paint-cancel" type="button">Non</button>
+          <button id="paint-go" class="go" type="button"></button>
+        </div>
+      </div>
+      <div id="decor-held" hidden>
+        <div>
+          <p id="held-title"></p>
+          <button id="held-cancel" type="button" aria-label="Annuler">✕</button>
+        </div>
+        <div id="held-buttons">
+          <button id="held-stow" type="button">Ranger</button>
+          <button id="held-turn" type="button"></button>
+          <button id="held-color" type="button"></button>
+          <button id="held-go" class="go" type="button"></button>
+        </div>
       </div>
     </section>
     <section id="contest" aria-label="Concours" hidden>
