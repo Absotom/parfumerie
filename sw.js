@@ -1,7 +1,7 @@
 // Complété par vite.config.ts au moment de la publication.
 const PREFIX = 'parfumerie-';
-const CACHE = `${PREFIX}d2b032f5c5fe`;
-const FILES = ["./","assets/index-BxaIdvgJ.js","assets/index-DjuYump0.css","icon-192.png","icon-512.png","manifest.webmanifest"];
+const CACHE = `${PREFIX}ba1a3206a9e9`;
+const FILES = ["./","assets/index-DOo2kivS.js","assets/index-DjuYump0.css","icon-192.png","icon-512.png","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   // « reload » évite de garder un ancien fichier du cache HTTP.
